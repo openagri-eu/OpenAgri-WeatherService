@@ -47,7 +47,7 @@ PyJWT==2.15.1
 pymongo==4.20.3
 pyparsing==3.3.4
 python-dotenv==1.2.4
-python-multipart==0.0.36
+python-multipart==0.0.37
 PyYAML==6.0.5
 rdflib==7.6.0
 referencing==0.37.0
@@ -57,10 +57,10 @@ shellingham==1.5.4
 six==1.17.0
 sniffio==1.3.1
 stack-data==0.6.3
-starlette==1.10.0
+starlette==1.11.0
 toml==0.10.2
 traitlets==5.16.1
-typer==0.29.4
+typer==0.29.5
 typing_extensions==4.16.0
 typing-inspection==0.4.5
 ujson==6.1.0
